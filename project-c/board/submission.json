@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:27:30.691Z",
+  "savedAt": "2026-12-11T07:28:18.218Z",
   "groups": [
     {
       "id": "85f36b16-7615-4826-baef-fb377d5a05f2",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "Ambiguous Requirement: \"I need to be able to mark an item as 'Sold Out' instantly.\" (Interview with Chef)\nExplanation: The word \"instantly\" lacks a measurable latency target (e.g., syncing to student apps within 5 seconds). It also does not clarify how the system handles orders already sitting in a student's cart or submitted seconds before the item is marked unavailable.",
-    "ambiguity2": "",
+    "ambiguity2": "Ambiguous Requirement: \"We need to reduce the queue.\" (Cafeteria Manager)\nExplanation: \"Reduce the queue\" has no measurable success metric (e.g., cutting average wait times from 20 minutes down to under 5 minutes). Additionally, it does not specify whether mobile orders share the regular line or require a separate express pickup counter.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
