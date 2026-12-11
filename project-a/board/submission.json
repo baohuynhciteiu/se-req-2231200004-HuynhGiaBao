@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T06:52:22.237Z",
+  "savedAt": "2026-12-11T06:53:44.234Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -32,6 +32,16 @@
       "id": "f0c164d1-f085-4d30-ab52-379248d98dcc",
       "title": "US002 (Persona: Student)",
       "description": "User Story: As a Student, I want to drag and drop courses onto an interactive weekly calendar, so that I can visually check whether my chosen classes fit without time conflicts.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given a course from the catalog is dragged onto the calendar grid, when dropped, it displays accurately in its assigned days and time blocks.\n\n[Pass/Fail] Given two courses have overlapping class times, when the second course is added, the system highlights the conflict in red and displ",
+      "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "58ec3f12-122e-4f14-9f71-7a995765243d",
+      "title": "US003 (Persona: Student)",
+      "description": "User Story: As a Student, I want the app to warn me whenever I select a class that starts at 8:00 AM, so that I can avoid enrolling in early morning classes that I am likely to oversleep.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given a course starts at 8:00 AM (or earlier), when the student adds it to their calendar, a warning dialog appears notifying them of the early start time.\n\n[Pass/Fail] Given the warning dialog is displayed, the student can choose either \"Add Anyway\" to keep the class or \"Canc",
       "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
       "status": "todo",
       "type": "User Story",
