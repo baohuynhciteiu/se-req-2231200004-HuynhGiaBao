@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T06:45:24.681Z",
+  "savedAt": "2026-12-11T06:46:26.972Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "\"The course catalog is ugly.\" (Focus Group - Freshmen)\nExplanation: The term \"ugly\" is entirely subjective and lacks measurable UI/UX acceptance criteria. It does not specify what makes the current catalog difficult to use (e.g., poor readability, slow search, lack of color coding, or non-responsive layout), making it impossible for developers and testers to objectively verify when the new design meets user expectations.",
     "ambiguity2": "\"The system needs to stop them from even asking. Also, I want to be able to override the system manually if a student has special permission.\" (Head of Advising)\nExplanation: The phrase \"stop them from even asking\" does not clearly define the expected system behavior (e.g., whether to hard-block enrollment, display an automated prerequisite eligibility indicator, or show an explanatory tooltip). Additionally, \"special permission\" has unclear boundaries because it does not define who can grant it, what proof is required, or whether an expiration period applies to the override.",
-    "conflictSolution": "",
+    "conflictSolution": "Conflict: The Registrar requires the system to link to the live database and prevent students from adding full classes to their roadmap. However, the Head of Advising wants students to plan 4 years ahead, when live seat counts and future class schedules do not exist yet.\nProposed Solution: Split the roadmap tool into two distinct modes:\n\n4-Year Long-Term Planner: Uses static curriculum rules and prerequisite trees so students can plan future semesters without checking live seat availability.\n\nCurrent Term Schedule Builder: Connects to the Registrar's live database during active registration periods to enforce real-time seat capacity and block students from adding full classes.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
