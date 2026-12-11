@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:10:23.680Z",
+  "savedAt": "2026-12-11T07:11:19.652Z",
   "groups": [
     {
       "id": "a0d244d1-dd7b-4183-83e3-1cf9570408eb",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "Ambiguous Requirement: \"Also, I want to be able to auction items, not just set a fixed price.\" (Survey Response - Senior Student)\nExplanation: The term \"auction\" lacks essential business rules and operational boundaries. It does not specify the auction duration, minimum bid increments, whether sellers can set a reserve price, or how the system handles a winning bidder who fails to show up or pay (especially since payments occur outside the app",
     "ambiguity2": "Ambiguous Requirement: \"Only people with a valid '.edu' email address can create an account.\" (Student Union President)\nExplanation: Allowing any generic .edu email does not guarantee campus exclusivity, as students or alumni from other universities could still register. The requirement does not clarify whether sign-up must be restricted strictly to this specific university's domain (e.g., @myuniversity.edu), whether email verification is mandatory, or what happens to accounts after graduation",
-    "conflictSolution": "",
+    "conflictSolution": "Conflict: The University Legal Team strictly prohibits the app from processing or handling any money (requiring peer-to-peer payment via cash or Venmo), whereas the Student Union President wants to collect a 2% transaction fee on sales to fund club activities.\nProposed Solution: Keep all payments completely off-platform (cash or Venmo) to comply with Legal requirements and drop the 2% transaction fee. To fund club activities without touching user transactions, add an optional voluntary donation link (redirecting to the Student Union's external Venmo/donation page) or fund clubs via sponsored campus banners and existing Student Union budgets.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
