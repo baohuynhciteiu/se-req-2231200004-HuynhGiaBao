@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:17:13.957Z",
+  "savedAt": "2026-12-11T07:21:00.194Z",
   "groups": [
     {
       "id": "a0d244d1-dd7b-4183-83e3-1cf9570408eb",
@@ -42,6 +42,16 @@
       "id": "8c023383-1404-4ce6-a2bb-1ca9d7b4dd7f",
       "title": "US003: Item Auction Listing",
       "description": "As a Student, I want to list items as a timed auction with a starting price, so that I can receive competitive offers from buyers.\n\nAcceptance Criteria:\n- [Pass/Fail] Seller can select \"Auction\", set a starting bid, and choose an end date/time.\n- [Pass/Fail] Bids lower than the current highest bid plus minimum increment are rejected.\n- [Pass/Fail] When the timer expires, bidding closes and the highest bidder is notified.",
+      "groupId": "199ced24-6196-45eb-941f-d8e4921356f0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "8065f0e3-8b74-4b10-a991-267e4fc18a98",
+      "title": "US004: Safe Exchange Zone Chat Lock",
+      "description": "As a Student, I want to select a Safe Exchange Zone before chatting with a buyer or seller, so that we agree on a safe campus meetup spot.\n\nAcceptance Criteria:\n- [Pass/Fail] The chat input is disabled until a Safe Exchange Zone (e.g., Library Lobby) is selected.\n- [Pass/Fail] Selecting a zone unlocks chat and pins the chosen location at the top of the conversation.",
       "groupId": "199ced24-6196-45eb-941f-d8e4921356f0",
       "status": "todo",
       "type": "User Story",
