@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T06:51:23.267Z",
+  "savedAt": "2026-12-11T06:52:22.237Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -22,6 +22,16 @@
       "id": "12964898-6298-45b9-bf3f-61c77baf2f34",
       "title": "US001",
       "description": "User Story: As a Student, I want the system to automatically verify course prerequisites when I add a class to my roadmap, so that I do not accidentally plan or register for courses I am ineligible to take.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given a student has not completed Prerequisite A, when they attempt to add Course B to the current term, the system blocks the action and displays an error naming Prerequisite A.\n\n[Pass/Fail] Given a student has completed Prerequisite A (or placed it in an e",
+      "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "f0c164d1-f085-4d30-ab52-379248d98dcc",
+      "title": "US002 (Persona: Student)",
+      "description": "User Story: As a Student, I want to drag and drop courses onto an interactive weekly calendar, so that I can visually check whether my chosen classes fit without time conflicts.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given a course from the catalog is dragged onto the calendar grid, when dropped, it displays accurately in its assigned days and time blocks.\n\n[Pass/Fail] Given two courses have overlapping class times, when the second course is added, the system highlights the conflict in red and displ",
       "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
       "status": "todo",
       "type": "User Story",
