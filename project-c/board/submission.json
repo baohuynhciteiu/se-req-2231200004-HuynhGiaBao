@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:35:40.432Z",
+  "savedAt": "2026-12-11T07:36:14.814Z",
   "groups": [
     {
       "id": "85f36b16-7615-4826-baef-fb377d5a05f2",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Administrator"
+    },
+    {
+      "id": "360236d8-bf22-49dc-a90d-c4c49345cf02",
+      "title": "NFR Epic 1: NFR 1 (Reliability & Offline Availability): The kitchen display system",
+      "description": "NFR 1 (Reliability & Offline Availability): The kitchen display system must operate offline for at least 10 minutes during Wi-Fi outages without crashing and automatically sync queued data once reconnected.",
+      "groupId": "07b7488d-5e40-4586-8fab-6fc18619c401",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "d592ee02-a70a-45b2-81e1-1a4d630bf553",
+      "title": "NFR Epic 2: NFR 2 (Performance & Real-Time Sync): Marking an item as \"Sold Out\" on",
+      "description": "NFR 2 (Performance & Real-Time Sync): Marking an item as \"Sold Out\" on the kitchen screen must propagate to student mobile menus within 5 seconds under normal network conditions.",
+      "groupId": "07b7488d-5e40-4586-8fab-6fc18619c401",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3f1f512e-bc0f-4ca3-991b-660965fc6d8c",
+      "title": "NFR Epic 3: NFR 3 (Usability & Allergy Safety): Enabling an allergy filter (such a",
+      "description": "NFR 3 (Usability & Allergy Safety): Enabling an allergy filter (such as \"No Peanuts\") must completely hide all matching allergen items from the menu interface rather than merely graying them out.",
+      "groupId": "07b7488d-5e40-4586-8fab-6fc18619c401",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
