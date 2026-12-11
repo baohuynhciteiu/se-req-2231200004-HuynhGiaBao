@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:01:57.610Z",
+  "savedAt": "2026-12-11T07:04:37.689Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Administrator"
+    },
+    {
+      "id": "4f723423-ea6f-4e4f-81ce-6c7df171affb",
+      "title": "NFR Epic 1: NFR 1 (Security & Data Privacy): Enforce strict role-based access cont",
+      "description": "NFR 1 (Security & Data Privacy): Enforce strict role-based access control (RBAC) and data isolation so that under no circumstances can a student view or access another student's schedule or academic record.",
+      "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "7e0018e0-a563-4348-aa1d-16a99a147823",
+      "title": "NFR Epic 2: NFR 2 (Auditability & Logging): Automatically record an immutable audi",
+      "description": "NFR 2 (Auditability & Logging): Automatically record an immutable audit log (including Advisor ID, Student ID, Course Code, Timestamp, and Justification) every time an advisor performs a manual prerequisite override.",
+      "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "cc52246e-966c-4a0f-8092-f860f1e7819c",
+      "title": "NFR Epic 3: NFR 3 (Usability): Provide an intuitive drag-and-drop calendar interfa",
+      "description": "NFR 3 (Usability): Provide an intuitive drag-and-drop calendar interface with immediate visual feedback for schedule conflicts and early-morning (8:00 AM) class warnings",
+      "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
