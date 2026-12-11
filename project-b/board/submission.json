@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-12-11T07:08:55.913Z",
+  "groups": [
+    {
+      "id": "a0d244d1-dd7b-4183-83e3-1cf9570408eb",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "199ced24-6196-45eb-941f-d8e4921356f0",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "4c280ce1-d7a3-45f9-9414-cf069b436c1c",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Ambiguous Requirement: \"Also, I want to be able to auction items, not just set a fixed price.\" (Survey Response - Senior Student)\nExplanation: The term \"auction\" lacks essential business rules and operational boundaries. It does not specify the auction duration, minimum bid increments, whether sellers can set a reserve price, or how the system handles a winning bidder who fails to show up or pay (especially since payments occur outside the app",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
