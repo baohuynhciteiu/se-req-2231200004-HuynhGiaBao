@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T06:57:02.471Z",
+  "savedAt": "2026-12-11T07:01:57.610Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -21,7 +21,7 @@
     {
       "id": "12964898-6298-45b9-bf3f-61c77baf2f34",
       "title": "US001",
-      "description": "User Story: As a Student, I want the system to automatically verify course prerequisites when I add a class to my roadmap, so that I do not accidentally plan or register for courses I am ineligible to take.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given a student has not completed Prerequisite A, when they attempt to add Course B to the current term, the system blocks the action and displays an error naming Prerequisite A.\n\n[Pass/Fail] Given a student has completed Prerequisite A (or placed it in an e",
+      "description": "As a Student, I want the system to verify prerequisites when I add a course, so that I avoid registering for ineligible classes.\n\nAcceptance Criteria:\n- [Pass/Fail] Adding Course B without completing Prerequisite A is blocked with an error naming Prerequisite A.\n- [Pass/Fail] Adding Course B after completing Prerequisite A (or placing it in an earlier term) succeeds without error.",
       "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
       "status": "todo",
       "type": "User Story",
@@ -31,7 +31,7 @@
     {
       "id": "f0c164d1-f085-4d30-ab52-379248d98dcc",
       "title": "US002 (Persona: Student)",
-      "description": "User Story: As a Student, I want to drag and drop courses onto an interactive weekly calendar, so that I can visually check whether my chosen classes fit without time conflicts.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given a course from the catalog is dragged onto the calendar grid, when dropped, it displays accurately in its assigned days and time blocks.\n\n[Pass/Fail] Given two courses have overlapping class times, when the second course is added, the system highlights the conflict in red and displ",
+      "description": "As a Student, I want to drag and drop courses onto a weekly calendar, so that I can visually check for time conflicts.\n\nAcceptance Criteria:\n- [Pass/Fail] Dragging a course onto the calendar displays it in its exact days and time slots.\n- [Pass/Fail] Adding two overlapping courses highlights the conflict in red and displays a time-overlap warning.",
       "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
       "status": "todo",
       "type": "User Story",
@@ -41,7 +41,7 @@
     {
       "id": "58ec3f12-122e-4f14-9f71-7a995765243d",
       "title": "US003 (Persona: Student)",
-      "description": "User Story: As a Student, I want the app to warn me whenever I select a class that starts at 8:00 AM, so that I can avoid enrolling in early morning classes that I am likely to oversleep.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given a course starts at 8:00 AM (or earlier), when the student adds it to their calendar, a warning dialog appears notifying them of the early start time.\n\n[Pass/Fail] Given the warning dialog is displayed, the student can choose either \"Add Anyway\" to keep the class or \"Canc",
+      "description": "As a Student, I want a warning when I select an 8:00 AM class, so that I can avoid early classes I might oversleep.\n\nAcceptance Criteria:\n- [Pass/Fail] Adding a class starting at or before 8:00 AM triggers an early-morning warning dialog.\n- [Pass/Fail] User can click \"Add Anyway\" to keep the class or \"Cancel\" to remove it.\n- [Pass/Fail] Classes starting after 8:00 AM show no warning.",
       "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
       "status": "todo",
       "type": "User Story",
@@ -51,7 +51,7 @@
     {
       "id": "5d6de753-8fb6-41c2-ad5b-26d602d01a5c",
       "title": "US004 (Persona: Administrator/Staff – Academic Advisor)",
-      "description": "User Story: As an Academic Advisor (Staff), I want to manually override a prerequisite requirement for a specific student, so that students granted special permission can enroll in the course.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given an authenticated Academic Advisor selects a student and course, when they submit an override with a mandatory reason, the prerequisite lock is lifted for that student.\n\n[Pass/Fail] Given a Student user attempts to access the override feature, the button is hidden an",
+      "description": "As an Academic Advisor (Staff), I want to manually override a prerequisite for a student, so that students with special permission can enroll.\n\nAcceptance Criteria:\n- [Pass/Fail] Advisor submits override with a required reason, lifting the lock for that student.\n- [Pass/Fail] Students cannot access override controls (unauthorized).\n- [Pass/Fail] System auto-logs Advisor ID, Student ID, Course, Reason, and Timestamp.",
       "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
       "status": "todo",
       "type": "User Story",
@@ -61,7 +61,7 @@
     {
       "id": "fa925a48-272e-47c0-86ea-14e225ec74bf",
       "title": "US005 (Persona: Administrator/Staff – IT Security Officer)",
-      "description": "User Story: As an IT Security Officer (Administrator), I want to view and export immutable audit logs of all manual prerequisite overrides, so that I can monitor compliance and audit staff actions.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given an authenticated IT Security Officer opens the Audit Log page, all override events are listed with Advisor ID, Student ID, Course Code, Timestamp, and Reason.\n\n[Pass/Fail] Given an audit log entry exists, no user (including Advisors and Administrators) can edit",
+      "description": "As an IT Security Officer (Admin), I want to view and export immutable override audit logs, so that I can audit staff actions.\n\nAcceptance Criteria:\n- [Pass/Fail] Audit log lists Advisor ID, Student ID, Course, Timestamp, and Reason.\n- [Pass/Fail] No user can edit or delete existing log entries.\n- [Pass/Fail] Logs can be filtered by date or advisor and exported to CSV.",
       "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
       "status": "todo",
       "type": "User Story",
