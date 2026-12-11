@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:13:57.142Z",
+  "savedAt": "2026-12-11T07:15:27.554Z",
   "groups": [
     {
       "id": "a0d244d1-dd7b-4183-83e3-1cf9570408eb",
@@ -22,6 +22,16 @@
       "id": "c1990555-dab1-4744-9fad-d51f32621800",
       "title": "US001: University Email Sign-Up",
       "description": "As a Student, I want to register using my university .edu email, so that only verified campus members can use the marketplace.\n\nAcceptance Criteria:\n- [Pass/Fail] Entering a non-.edu email (e.g., @gmail.com) blocks signup with an error.\n- [Pass/Fail] Entering a valid university .edu email sends a verification link.\n- [Pass/Fail] The account remains inactive until the verification link is clicked.",
+      "groupId": "199ced24-6196-45eb-941f-d8e4921356f0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "6e0a411f-f6e7-4319-a723-7ff24d95a15b",
+      "title": "US002: ISBN Barcode Scanner",
+      "description": "As a Student, I want to scan a textbook's ISBN barcode with my phone camera, so that I can list books without typing details manually.\n\nAcceptance Criteria:\n- [Pass/Fail] Scanning a valid ISBN barcode auto-fills the book title and ISBN within 3 seconds.\n- [Pass/Fail] If the barcode is unreadable or not found, the app prompts the user to enter book details manually.",
       "groupId": "199ced24-6196-45eb-941f-d8e4921356f0",
       "status": "todo",
       "type": "User Story",
