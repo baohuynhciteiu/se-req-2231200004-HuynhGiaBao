@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:34:47.279Z",
+  "savedAt": "2026-12-11T07:35:40.432Z",
   "groups": [
     {
       "id": "85f36b16-7615-4826-baef-fb377d5a05f2",
@@ -52,6 +52,16 @@
       "id": "abbb57e4-b31a-4216-a2a8-25ccf55d83b8",
       "title": "US004: Instant Sold-Out Toggle",
       "description": "As a Chef (Staff), I want to mark a menu item as \"Sold Out\" with one tap, so that students stop ordering out-of-stock dishes.\n\nAcceptance Criteria:\n- [Pass/Fail] Tapping \"Sold Out\" updates the item status and disables ordering on student apps within 5 seconds.\n- [Pass/Fail] Students with the sold-out item in their cart receive an alert before checkout.",
+      "groupId": "07b7488d-5e40-4586-8fab-6fc18619c401",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator"
+    },
+    {
+      "id": "69bdb6a7-cc3e-426e-8b97-d1d7540b1097",
+      "title": "US005: Offline-Resilient Kitchen Display",
+      "description": "As a Kitchen Staff member, I want the kitchen order screen to keep running offline for at least 10 minutes during Wi-Fi drops, so that lunch prep is never interrupted.\n\nAcceptance Criteria:\n- [Pass/Fail] Disconnecting Wi-Fi for 10 minutes keeps active orders visible without crashing.\n- [Pass/Fail] Reconnecting Wi-Fi automatically syncs status updates and new orders without duplicates.",
       "groupId": "07b7488d-5e40-4586-8fab-6fc18619c401",
       "status": "todo",
       "type": "User Story",
