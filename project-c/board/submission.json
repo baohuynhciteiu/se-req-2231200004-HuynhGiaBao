@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-12-11T07:27:30.691Z",
+  "groups": [
+    {
+      "id": "85f36b16-7615-4826-baef-fb377d5a05f2",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "07b7488d-5e40-4586-8fab-6fc18619c401",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "8a4a967f-c0ae-49ff-9579-8b6a22827823",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Ambiguous Requirement: \"I need to be able to mark an item as 'Sold Out' instantly.\" (Interview with Chef)\nExplanation: The word \"instantly\" lacks a measurable latency target (e.g., syncing to student apps within 5 seconds). It also does not clarify how the system handles orders already sitting in a student's cart or submitted seconds before the item is marked unavailable.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
