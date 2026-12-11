@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T06:46:26.972Z",
+  "savedAt": "2026-12-11T06:47:24.615Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -22,8 +22,8 @@
     "ambiguity1": "\"The course catalog is ugly.\" (Focus Group - Freshmen)\nExplanation: The term \"ugly\" is entirely subjective and lacks measurable UI/UX acceptance criteria. It does not specify what makes the current catalog difficult to use (e.g., poor readability, slow search, lack of color coding, or non-responsive layout), making it impossible for developers and testers to objectively verify when the new design meets user expectations.",
     "ambiguity2": "\"The system needs to stop them from even asking. Also, I want to be able to override the system manually if a student has special permission.\" (Head of Advising)\nExplanation: The phrase \"stop them from even asking\" does not clearly define the expected system behavior (e.g., whether to hard-block enrollment, display an automated prerequisite eligibility indicator, or show an explanatory tooltip). Additionally, \"special permission\" has unclear boundaries because it does not define who can grant it, what proof is required, or whether an expiration period applies to the override.",
     "conflictSolution": "Conflict: The Registrar requires the system to link to the live database and prevent students from adding full classes to their roadmap. However, the Head of Advising wants students to plan 4 years ahead, when live seat counts and future class schedules do not exist yet.\nProposed Solution: Split the roadmap tool into two distinct modes:\n\n4-Year Long-Term Planner: Uses static curriculum rules and prerequisite trees so students can plan future semesters without checking live seat availability.\n\nCurrent Term Schedule Builder: Connects to the Registrar's live database during active registration periods to enforce real-time seat capacity and block students from adding full classes.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "NFR 1 (Security & Data Privacy): Enforce strict role-based access control (RBAC) and data isolation so that under no circumstances can a student view or access another student's schedule or academic record.",
+    "nfr2": "NFR 2 (Auditability & Logging): Automatically record an immutable audit log (including Advisor ID, Student ID, Course Code, Timestamp, and Justification) every time an advisor performs a manual prerequisite override.",
+    "nfr3": "NFR 3 (Usability): Provide an intuitive drag-and-drop calendar interface with immediate visual feedback for schedule conflicts and early-morning (8:00 AM) class warnings"
   }
 }
