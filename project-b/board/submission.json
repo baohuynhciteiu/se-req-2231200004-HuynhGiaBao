@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:22:20.005Z",
+  "savedAt": "2026-12-11T07:23:10.731Z",
   "groups": [
     {
       "id": "a0d244d1-dd7b-4183-83e3-1cf9570408eb",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Administrator"
+    },
+    {
+      "id": "74f7ea0e-2512-4027-84c0-f30dbea2f312",
+      "title": "NFR Epic 1: NFR 1 (Security & Access Control): Enforce strict university .edu emai",
+      "description": "NFR 1 (Security & Access Control): Enforce strict university .edu email verification so only authenticated campus community members can create accounts and access listings.",
+      "groupId": "199ced24-6196-45eb-941f-d8e4921356f0",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "51bf175d-ac73-42ba-a851-3cf9da0cdcc3",
+      "title": "NFR Epic 2: NFR 2 (Safety & Legal Compliance): Require Safe Exchange Zone selectio",
+      "description": "NFR 2 (Safety & Legal Compliance): Require Safe Exchange Zone selection before unlocking user chat, and ensure the system never processes, stores, or transmits any financial payment data.",
+      "groupId": "199ced24-6196-45eb-941f-d8e4921356f0",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "2ecb0ace-11cc-4342-9c0b-86ab649d97a9",
+      "title": "NFR Epic 3: NFR 3 (Usability & Performance): Provide fast camera-based ISBN barcod",
+      "description": "NFR 3 (Usability & Performance): Provide fast camera-based ISBN barcode scanning that auto-populates textbook title and metadata within 3 seconds to minimize manual typing.",
+      "groupId": "199ced24-6196-45eb-941f-d8e4921356f0",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
