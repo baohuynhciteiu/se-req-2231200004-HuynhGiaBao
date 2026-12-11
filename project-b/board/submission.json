@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:12:33.654Z",
+  "savedAt": "2026-12-11T07:13:57.142Z",
   "groups": [
     {
       "id": "a0d244d1-dd7b-4183-83e3-1cf9570408eb",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "c1990555-dab1-4744-9fad-d51f32621800",
+      "title": "US001: University Email Sign-Up",
+      "description": "As a Student, I want to register using my university .edu email, so that only verified campus members can use the marketplace.\n\nAcceptance Criteria:\n- [Pass/Fail] Entering a non-.edu email (e.g., @gmail.com) blocks signup with an error.\n- [Pass/Fail] Entering a valid university .edu email sends a verification link.\n- [Pass/Fail] The account remains inactive until the verification link is clicked.",
+      "groupId": "199ced24-6196-45eb-941f-d8e4921356f0",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "Ambiguous Requirement: \"Also, I want to be able to auction items, not just set a fixed price.\" (Survey Response - Senior Student)\nExplanation: The term \"auction\" lacks essential business rules and operational boundaries. It does not specify the auction duration, minimum bid increments, whether sellers can set a reserve price, or how the system handles a winning bidder who fails to show up or pay (especially since payments occur outside the app",
     "ambiguity2": "Ambiguous Requirement: \"Only people with a valid '.edu' email address can create an account.\" (Student Union President)\nExplanation: Allowing any generic .edu email does not guarantee campus exclusivity, as students or alumni from other universities could still register. The requirement does not clarify whether sign-up must be restricted strictly to this specific university's domain (e.g., @myuniversity.edu), whether email verification is mandatory, or what happens to accounts after graduation",
