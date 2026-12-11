@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T06:55:52.007Z",
+  "savedAt": "2026-12-11T06:57:02.471Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -52,6 +52,16 @@
       "id": "5d6de753-8fb6-41c2-ad5b-26d602d01a5c",
       "title": "US004 (Persona: Administrator/Staff – Academic Advisor)",
       "description": "User Story: As an Academic Advisor (Staff), I want to manually override a prerequisite requirement for a specific student, so that students granted special permission can enroll in the course.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given an authenticated Academic Advisor selects a student and course, when they submit an override with a mandatory reason, the prerequisite lock is lifted for that student.\n\n[Pass/Fail] Given a Student user attempts to access the override feature, the button is hidden an",
+      "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator"
+    },
+    {
+      "id": "fa925a48-272e-47c0-86ea-14e225ec74bf",
+      "title": "US005 (Persona: Administrator/Staff – IT Security Officer)",
+      "description": "User Story: As an IT Security Officer (Administrator), I want to view and export immutable audit logs of all manual prerequisite overrides, so that I can monitor compliance and audit staff actions.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given an authenticated IT Security Officer opens the Audit Log page, all override events are listed with Advisor ID, Student ID, Course Code, Timestamp, and Reason.\n\n[Pass/Fail] Given an audit log entry exists, no user (including Advisors and Administrators) can edit",
       "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
       "status": "todo",
       "type": "User Story",
