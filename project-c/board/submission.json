@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:30:14.254Z",
+  "savedAt": "2026-12-11T07:31:23.531Z",
   "groups": [
     {
       "id": "85f36b16-7615-4826-baef-fb377d5a05f2",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "7bce75e2-6cde-4588-ae4c-7c4c828ac1ea",
+      "title": "US001: Mobile Food Ordering",
+      "description": "As a Student, I want to order and pay for cafeteria meals on my phone while walking from class, so that I can skip the 20-minute lunch line.\n\nAcceptance Criteria:\n- [Pass/Fail] Student can browse the active menu, add items to cart, and place an order.\n- [Pass/Fail] Placing an order generates a unique pickup code and estimated ready time.",
+      "groupId": "07b7488d-5e40-4586-8fab-6fc18619c401",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "Ambiguous Requirement: \"I need to be able to mark an item as 'Sold Out' instantly.\" (Interview with Chef)\nExplanation: The word \"instantly\" lacks a measurable latency target (e.g., syncing to student apps within 5 seconds). It also does not clarify how the system handles orders already sitting in a student's cart or submitted seconds before the item is marked unavailable.",
     "ambiguity2": "Ambiguous Requirement: \"We need to reduce the queue.\" (Cafeteria Manager)\nExplanation: \"Reduce the queue\" has no measurable success metric (e.g., cutting average wait times from 20 minutes down to under 5 minutes). Additionally, it does not specify whether mobile orders share the regular line or require a separate express pickup counter.",
