@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T06:53:44.234Z",
+  "savedAt": "2026-12-11T06:55:52.007Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "5d6de753-8fb6-41c2-ad5b-26d602d01a5c",
+      "title": "US004 (Persona: Administrator/Staff – Academic Advisor)",
+      "description": "User Story: As an Academic Advisor (Staff), I want to manually override a prerequisite requirement for a specific student, so that students granted special permission can enroll in the course.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given an authenticated Academic Advisor selects a student and course, when they submit an override with a mandatory reason, the prerequisite lock is lifted for that student.\n\n[Pass/Fail] Given a Student user attempts to access the override feature, the button is hidden an",
+      "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator"
     }
   ],
   "analysis": {
