@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T06:47:24.615Z",
+  "savedAt": "2026-12-11T06:51:23.267Z",
   "groups": [
     {
       "id": "a7541d27-14c9-4395-86ee-91bd4fdcab9c",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "12964898-6298-45b9-bf3f-61c77baf2f34",
+      "title": "US001",
+      "description": "User Story: As a Student, I want the system to automatically verify course prerequisites when I add a class to my roadmap, so that I do not accidentally plan or register for courses I am ineligible to take.\n\nAcceptance Criteria:\n\n[Pass/Fail] Given a student has not completed Prerequisite A, when they attempt to add Course B to the current term, the system blocks the action and displays an error naming Prerequisite A.\n\n[Pass/Fail] Given a student has completed Prerequisite A (or placed it in an e",
+      "groupId": "0dc8981c-e361-4b06-b677-4604fbb50407",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"The course catalog is ugly.\" (Focus Group - Freshmen)\nExplanation: The term \"ugly\" is entirely subjective and lacks measurable UI/UX acceptance criteria. It does not specify what makes the current catalog difficult to use (e.g., poor readability, slow search, lack of color coding, or non-responsive layout), making it impossible for developers and testers to objectively verify when the new design meets user expectations.",
     "ambiguity2": "\"The system needs to stop them from even asking. Also, I want to be able to override the system manually if a student has special permission.\" (Head of Advising)\nExplanation: The phrase \"stop them from even asking\" does not clearly define the expected system behavior (e.g., whether to hard-block enrollment, display an automated prerequisite eligibility indicator, or show an explanatory tooltip). Additionally, \"special permission\" has unclear boundaries because it does not define who can grant it, what proof is required, or whether an expiration period applies to the override.",
