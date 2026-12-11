@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-11T07:29:09.960Z",
+  "savedAt": "2026-12-11T07:30:14.254Z",
   "groups": [
     {
       "id": "85f36b16-7615-4826-baef-fb377d5a05f2",
@@ -22,8 +22,8 @@
     "ambiguity1": "Ambiguous Requirement: \"I need to be able to mark an item as 'Sold Out' instantly.\" (Interview with Chef)\nExplanation: The word \"instantly\" lacks a measurable latency target (e.g., syncing to student apps within 5 seconds). It also does not clarify how the system handles orders already sitting in a student's cart or submitted seconds before the item is marked unavailable.",
     "ambiguity2": "Ambiguous Requirement: \"We need to reduce the queue.\" (Cafeteria Manager)\nExplanation: \"Reduce the queue\" has no measurable success metric (e.g., cutting average wait times from 20 minutes down to under 5 minutes). Additionally, it does not specify whether mobile orders share the regular line or require a separate express pickup counter.",
     "conflictSolution": "Conflict: The Chef requires instant \"Sold Out\" updates so students stop ordering out-of-stock dishes (a risk amplified by Marketing's 11:30 AM discount push notifications), but IT Infrastructure notes poor basement Wi-Fi requires the kitchen display to run offline for at least 10 minutes, blocking real-time sync.\nProposed Solution: Keep a 10-minute local offline buffer for existing kitchen orders so prep never stops, add a wired Ethernet/4G fallback for Chef inventory updates, and show a \"Syncing availability\" banner on student apps during outages with auto-refund or item-swap options upon reconnection.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "NFR 1 (Reliability & Offline Availability): The kitchen display system must operate offline for at least 10 minutes during Wi-Fi outages without crashing and automatically sync queued data once reconnected.",
+    "nfr2": "NFR 2 (Performance & Real-Time Sync): Marking an item as \"Sold Out\" on the kitchen screen must propagate to student mobile menus within 5 seconds under normal network conditions.",
+    "nfr3": "NFR 3 (Usability & Allergy Safety): Enabling an allergy filter (such as \"No Peanuts\") must completely hide all matching allergen items from the menu interface rather than merely graying them out."
   }
 }
